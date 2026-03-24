@@ -52,7 +52,7 @@ PostgreSQL
 
 Локальный запуск:
 ```bach
-git clone <repo_url>
+git clone https://github.com/KirillGusev0/Task_payment_service.git
 
 cd payments_service
 
